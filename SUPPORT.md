@@ -4,7 +4,7 @@ Need help with ExtForge? Pick the channel that matches your question.
 
 ## Documentation
 
-The full documentation site is at <https://extforge.arshadshah.com>:
+The full documentation site is at <https://docs.arshadshah.com/extforge/>:
 
 - **Getting started** — installation, project scaffolding, first build.
 - **Guides** — HMR, storage, messaging, CSUI, env loading, packaging.

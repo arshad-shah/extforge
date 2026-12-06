@@ -37,7 +37,7 @@ export function packagingNote(browser: string): string | undefined {
   return (
     'Safari: this .zip is not submittable on its own. Wrap dist/safari with ' +
     '`xcrun safari-web-extension-converter` (macOS + Xcode) and ship it through ' +
-    'App Store Connect. See https://extforge.arshadshah.com/guides/deployment/#safari'
+    'App Store Connect. See https://docs.arshadshah.com/extforge/guides/deployment/#safari'
   );
 }
 

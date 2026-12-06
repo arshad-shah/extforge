@@ -1,6 +1,6 @@
 # env-config example
 
-Demonstrates [`extforge/env`](https://extforge.arshadshah.com/reference/runtime/env/):
+Demonstrates [`extforge/env`](https://docs.arshadshah.com/extforge/reference/runtime/env/):
 loading `.env` files at build time and inlining `EXTFORGE_PUBLIC_*` values into
 the bundle.
 

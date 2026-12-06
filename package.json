@@ -78,12 +78,9 @@
     "release": "changeset publish",
     "prepublishOnly": "npm run lint && npm run typecheck && npm run build && npm run test",
     "docs:gen": "tsx scripts/gen-docs.ts",
-    "docs:gen:brand": "tsx scripts/gen-brand-css.ts",
     "docs:gen:config": "tsx scripts/gen-config-reference.ts",
     "docs:gen:errors": "tsx scripts/gen-error-codes.ts",
-    "docs:gen:plugins": "tsx scripts/gen-plugin-reference.ts",
-    "docs:dev": "pnpm docs:gen && pnpm --filter extforge-docs dev",
-    "docs:build": "pnpm docs:gen && pnpm --filter extforge-docs build"
+    "docs:gen:plugins": "tsx scripts/gen-plugin-reference.ts"
   },
   "dependencies": {
     "@arshad-shah/clif": "^1.4.0",
@@ -175,7 +172,7 @@
   "bugs": {
     "url": "https://github.com/arshad-shah/extforge/issues"
   },
-  "homepage": "https://extforge.arshadshah.com",
+  "homepage": "https://docs.arshadshah.com/extforge/",
   "publishConfig": {
     "access": "public",
     "registry": "https://registry.npmjs.org/"

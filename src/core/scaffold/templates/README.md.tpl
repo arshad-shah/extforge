@@ -2,7 +2,7 @@
 
 {{DESCRIPTION}}
 
-Built with [ExtForge](https://extforge.arshadshah.com).
+Built with [ExtForge](https://docs.arshadshah.com/extforge/).
 
 ## Development
 

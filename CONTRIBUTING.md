@@ -17,7 +17,7 @@ pnpm lint                               # biome check (lint + format)
 pnpm test                               # vitest run (happy-dom)
 pnpm build                              # tsup -> dist/
 
-pnpm docs:dev                           # docs site at http://localhost:4321
+pnpm docs:gen                           # regenerate the reference pages in docs-site/
 pnpm examples:build                     # build example extensions
 pnpm check:cross-browser                # build examples for all four targets
 pnpm test:e2e                           # Playwright e2e against built fixtures
@@ -53,7 +53,7 @@ src/
 tests/         vitest specs grouped by module
 tests-e2e/     Playwright e2e against built fixtures
 examples/      example extensions (vanilla-popup, react-csui, ...)
-docs-site/     Astro Starlight documentation site
+docs-site/     generated reference pages (config, errors, plugins) for the docs site
 scripts/       doc/codegen scripts (gen-*.ts)
 ```
 
@@ -103,13 +103,15 @@ the output when the source changes:
 
 ```bash
 pnpm docs:gen                # all of the below
-pnpm docs:gen:brand          # brand tokens -> brand.css
 pnpm docs:gen:config         # config schema -> reference
 pnpm docs:gen:errors         # error catalog -> reference
 pnpm docs:gen:plugins        # plugin API -> reference
 ```
 
-CI fails if the committed output drifts from the generator.
+CI fails if the committed output drifts from the generator. The pages are
+published at <https://docs.arshadshah.com/extforge/>. The
+[docs repo](https://github.com/arshad-shah/docs) copies them with
+`pnpm sync extforge`. Hand-written pages live in that repo.
 
 ## Changesets
 

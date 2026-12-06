@@ -6,7 +6,6 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = resolve(__dirname, '..');
 
 const steps = [
-  'gen-brand-css.ts',
   'gen-config-reference.ts',
   'gen-error-codes.ts',
   'gen-plugin-reference.ts',
