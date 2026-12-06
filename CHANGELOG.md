@@ -1,5 +1,39 @@
 # Changelog
 
+## 1.5.0
+
+### Minor Changes
+
+- [#151](https://github.com/arshad-shah/extforge/pull/151) [`7672f19`](https://github.com/arshad-shah/extforge/commit/7672f1975d10cf922be61f319e52b657b849d998) Thanks [@arshad-shah](https://github.com/arshad-shah)! - Add `extforge/i18n`: typed `chrome.i18n` with generated `_locales`.
+  
+  Setting `i18n: { defaultLocale: 'en' }` in `extforge.config.ts` compiles `locales/<lang>.yml` (or `.yaml` / `.json`) into `_locales/<lang>/messages.json` for every browser build, wires `default_locale` into the generated manifest, and generates typed message keys for `extforge/i18n`'s `t()` in `.extforge/modules.d.ts` (include it in your tsconfig):
+  
+  ```ts
+  // locales/en.yml
+  popup:
+    title: "My Extension"
+    greeting: "Hello, $1"
+  
+  // src/entrypoints/popup/index.tsx
+  import { t } from 'extforge/i18n'
+  t('popup.title')             // typed, autocompleted
+  t('popup.greeting', ['Sam']) // arity-checked
+  ```
+  
+  An unknown key, or a substitutions array of the wrong length, is a TypeScript error.
+  
+  Locale files may use BCP 47 names (`en-US.yml` becomes `_locales/en_US`). The build fails, rather than shipping a partial `_locales`, when a locale file can't be parsed, when two files map to the same locale, or when two keys collide in `messages.json` (`popup.title` and `popup_title`, or keys that differ only in case).
+  
+  `extforge doctor` gained an `i18n-locales` check that flags locales missing keys present in the default locale.
+
+### Patch Changes
+
+- [#165](https://github.com/arshad-shah/extforge/pull/165) [`69897af`](https://github.com/arshad-shah/extforge/commit/69897af0b85a739b7a55fe7109da244deaf97c33) Thanks [@arshad-shah](https://github.com/arshad-shah)! - Documentation moved to https://docs.arshadshah.com/extforge/. The package `homepage`, the error-code links the CLI prints (now `…/reference/errors/<code>/`), the Safari packaging hint, the `extforge/testing` not-modeled message and the scaffolded README point there.
+
+- [#150](https://github.com/arshad-shah/extforge/pull/150) [`8b52115`](https://github.com/arshad-shah/extforge/commit/8b52115bffdd775c00afb83542545748c7fa83a0) Thanks [@arshad-shah](https://github.com/arshad-shah)! - Be explicit about Safari. The package description, keywords, README and docs now say that Chrome, Edge and Firefox get store-ready archives, while Safari gets a ready-to-convert build that you finish with Apple's Xcode converter. `extforge package` now prints a warning after packaging Safari explaining that the `.zip` can't be submitted on its own.
+
+- [#165](https://github.com/arshad-shah/extforge/pull/165) [`69897af`](https://github.com/arshad-shah/extforge/commit/69897af0b85a739b7a55fe7109da244deaf97c33) Thanks [@arshad-shah](https://github.com/arshad-shah)! - Bump `ws` to ^8.23.0 to fix GHSA-37g9-w4hg-h9qr (memory exhaustion DoS via unbounded automatic pong responses).
+
 ## 1.4.0
 
 ### Minor Changes
