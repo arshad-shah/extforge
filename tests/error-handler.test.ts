@@ -17,7 +17,7 @@ describe('formatError', () => {
     expect(f.detail).toContain('extforge.config.ts:3:14');
     expect(f.detail).toContain('browsers[0] received "brave"');
     expect(f.hint).toContain('use "chrome"');
-    expect(f.docsUrl).toContain('EXT_CONFIG_INVALID');
+    expect(f.docsUrl).toContain('/reference/errors/ext_config_invalid/');
   });
 
   it('falls back to existing behavior for plain Error', () => {

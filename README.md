@@ -15,7 +15,7 @@
   <a href="https://www.npmjs.com/package/extforge"><img src="https://img.shields.io/npm/dm/extforge.svg?color=5B21B6" alt="npm downloads"></a>
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-FBBF24.svg" alt="License: MIT"></a>
   <a href="https://nodejs.org"><img src="https://img.shields.io/node/v/extforge?color=0F172A" alt="Node"></a>
-  <a href="https://extforge.arshadshah.com"><img src="https://img.shields.io/badge/docs-extforge.arshadshah.com-5B21B6" alt="Docs"></a>
+  <a href="https://docs.arshadshah.com/extforge/"><img src="https://img.shields.io/badge/docs-docs.arshadshah.com%2Fextforge-5B21B6" alt="Docs"></a>
 </p>
 
 ---
@@ -29,7 +29,7 @@ ExtForge is a zero-config build system for Manifest V3 browser extensions. One c
 | Chrome | ✅ | ✅ | ✅ store-ready `.zip` |
 | Edge | ✅ | ✅ | ✅ store-ready `.zip` |
 | Firefox | ✅ | ✅ temporary add-on | ✅ store-ready `.zip` |
-| Safari | ✅ Safari-flavoured MV3 build | — | ⚠️ `.zip` only. Wrap `dist/safari` with `xcrun safari-web-extension-converter` and ship through Xcode ([guide](https://extforge.arshadshah.com/guides/deployment/#safari)) |
+| Safari | ✅ Safari-flavoured MV3 build | — | ⚠️ `.zip` only. Wrap `dist/safari` with `xcrun safari-web-extension-converter` and ship through Xcode ([guide](https://docs.arshadshah.com/extforge/guides/deployment/#safari)) |
 
 Native Safari packaging is tracked in [#102](https://github.com/arshad-shah/extforge/issues/102).
 
@@ -44,7 +44,7 @@ pnpm dev
 
 Open `chrome://extensions`, enable Developer mode, and **Load unpacked** from `dist/chrome/`.
 
-[Full quick-start guide →](https://extforge.arshadshah.com/getting-started/quick-start/)
+[Full quick-start guide →](https://docs.arshadshah.com/extforge/getting-started/quick-start/)
 
 ## What it does <span id="features"></span>
 
@@ -77,20 +77,20 @@ Open `chrome://extensions`, enable Developer mode, and **Load unpacked** from `d
 pnpm add -D extforge
 ```
 
-Requires Node 22.12+. Optional: `pnpm add -D @swc/core react-refresh` to enable React Fast Refresh in dev. See [install guide](https://extforge.arshadshah.com/getting-started/install/) for npm/yarn/bun.
+Requires Node 22.12+. Optional: `pnpm add -D @swc/core react-refresh` to enable React Fast Refresh in dev. See [install guide](https://docs.arshadshah.com/extforge/getting-started/install/) for npm/yarn/bun.
 
 ## Docs <span id="docs"></span>
 
-Full documentation lives at **[extforge.arshadshah.com](https://extforge.arshadshah.com)**:
+Full documentation lives at **[docs.arshadshah.com/extforge](https://docs.arshadshah.com/extforge/)**:
 
-- [Configuration](https://extforge.arshadshah.com/reference/config/)
-- [Storage](https://extforge.arshadshah.com/reference/runtime/storage/) · [Messaging](https://extforge.arshadshah.com/reference/runtime/messaging/) · [CSUI](https://extforge.arshadshah.com/reference/runtime/csui/) · [Env](https://extforge.arshadshah.com/reference/runtime/env/) · [Logger](https://extforge.arshadshah.com/reference/runtime/logger/)
-- [Styling](https://extforge.arshadshah.com/guides/styling/)
-- [HMR & Fast Refresh](https://extforge.arshadshah.com/guides/hmr/)
-- [Plugin API](https://extforge.arshadshah.com/reference/plugins/api/)
-- [CLI commands](https://extforge.arshadshah.com/reference/cli/commands/)
-- [Error codes](https://extforge.arshadshah.com/reference/errors/)
-- [Brand guidelines](https://extforge.arshadshah.com/brand/guidelines/)
+- [Configuration](https://docs.arshadshah.com/extforge/reference/config/)
+- [Storage](https://docs.arshadshah.com/extforge/reference/runtime/storage/) · [Messaging](https://docs.arshadshah.com/extforge/reference/runtime/messaging/) · [CSUI](https://docs.arshadshah.com/extforge/reference/runtime/csui/) · [Env](https://docs.arshadshah.com/extforge/reference/runtime/env/) · [Logger](https://docs.arshadshah.com/extforge/reference/runtime/logger/)
+- [Styling](https://docs.arshadshah.com/extforge/guides/styling/)
+- [HMR & Fast Refresh](https://docs.arshadshah.com/extforge/guides/hmr/)
+- [Plugin API](https://docs.arshadshah.com/extforge/reference/plugins/api/)
+- [CLI commands](https://docs.arshadshah.com/extforge/reference/cli/commands/)
+- [Error codes](https://docs.arshadshah.com/extforge/reference/errors/)
+- [Brand guidelines](https://docs.arshadshah.com/extforge/brand/guidelines/)
 
 ## Examples
 

@@ -36,8 +36,8 @@ the diff. -->
 
 ## Documentation
 
-- [ ] Updated relevant pages under `docs-site/src/content/docs/`
-- [ ] Re-ran `pnpm docs:gen` if config / errors / plugins / brand changed
+- [ ] Updated the matching pages in [arshad-shah/docs](https://github.com/arshad-shah/docs) (`src/content/docs/extforge/`)
+- [ ] Re-ran `pnpm docs:gen` if config / errors / plugins changed
 - [ ] Added or updated TSDoc on any new public API surface
 - [ ] Added a Changeset (`pnpm changeset`) describing the bump
 

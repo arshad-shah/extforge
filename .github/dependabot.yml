@@ -38,29 +38,6 @@ updates:
         update-types:
           - version-update:semver-major
 
-  # Docs site
-  - package-ecosystem: npm
-    directory: "/docs-site"
-    schedule:
-      interval: weekly
-      day: monday
-      time: "06:30"
-      timezone: "Etc/UTC"
-    open-pull-requests-limit: 5
-    labels:
-      - dependencies
-      - docs
-    groups:
-      astro:
-        patterns:
-          - "astro"
-          - "@astrojs/*"
-          - "starlight*"
-      typedoc:
-        patterns:
-          - "typedoc"
-          - "typedoc-*"
-
   # E2E test workspace
   - package-ecosystem: npm
     directory: "/tests-e2e"

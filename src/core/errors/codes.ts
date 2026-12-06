@@ -16,8 +16,9 @@ export const ERROR_CODES = {
 
 export type ErrorCode = keyof typeof ERROR_CODES;
 
-export const DOCS_BASE = 'https://extforge.arshadshah.com/errors';
+export const DOCS_BASE = 'https://docs.arshadshah.com/extforge/reference/errors';
 
+/** Error pages are published under the lower-cased code, with a trailing slash. */
 export function docsUrlFor(code: ErrorCode): string {
-  return `${DOCS_BASE}/${code}`;
+  return `${DOCS_BASE}/${code.toLowerCase()}/`;
 }

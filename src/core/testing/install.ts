@@ -19,7 +19,7 @@ const NOT_MODELED = (ns: string, method: string) => {
   return () => {
     throw new Error(
       `chrome.${ns}.${method} is not modeled by extforge/testing v1; supply your own mock or extend the fake. ` +
-        `Docs: https://extforge.arshadshah.com/testing#unmodeled`,
+        `Docs: https://docs.arshadshah.com/extforge/reference/testing/chrome-fakes/#the-not-modeled-trap`,
     );
   };
 };

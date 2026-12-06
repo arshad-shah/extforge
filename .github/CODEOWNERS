@@ -25,7 +25,7 @@
 
 # Documentation
 /docs/                         @arshad-shah
-/docs-site/                    @arshad-shah
+/docs-site/                    @arshad-shah  # generated reference pages, synced into arshad-shah/docs
 /README.md                     @arshad-shah
 /SECURITY.md                   @arshad-shah
 /CONTRIBUTING.md               @arshad-shah

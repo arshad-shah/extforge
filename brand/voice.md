@@ -12,7 +12,7 @@ A zero-config build system for Manifest V3 browser extensions. Fast, opinionated
 ✖ EXT_CONFIG_INVALID
   browsers[0] received "brave"  (extforge.config.ts:3:14)
   Hint: Brave is Chromium-based; use "chrome" and load dist/chrome/.
-  Docs: https://extforge.arshadshah.com/errors/EXT_CONFIG_INVALID
+  Docs: https://docs.arshadshah.com/extforge/reference/errors/ext_config_invalid/
 ```
 
 Not:

@@ -45,6 +45,6 @@ GitHub release notes can act on. Examples:
 
 ## What gets ignored
 
-`.changeset/config.json` declares `extforge-docs`, the example apps, and the
+`.changeset/config.json` declares the example apps and the
 e2e test runner as `ignore`d packages — they're private workspace projects
 that are never published to npm and don't need version tracking.

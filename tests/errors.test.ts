@@ -62,7 +62,9 @@ describe('isExtForgeError', () => {
 
 describe('docsUrlFor', () => {
   it('produces a URL under the canonical docs base', () => {
-    expect(docsUrlFor('EXT_BUILD_FAILED')).toMatch(/\/errors\/EXT_BUILD_FAILED$/);
+    expect(docsUrlFor('EXT_BUILD_FAILED')).toBe(
+      'https://docs.arshadshah.com/extforge/reference/errors/ext_build_failed/',
+    );
   });
 });
 

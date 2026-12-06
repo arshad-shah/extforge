@@ -97,7 +97,7 @@
   
   There are no breaking changes from `0.6.x`. No config field was renamed, no
   export was removed, no CLI flag changed. What changes is the promise: the
-  surface documented in [API stability](https://extforge.arshadshah.com/reference/stability/)
+  surface documented in [API stability](https://docs.arshadshah.com/extforge/reference/stability/)
   is frozen for the life of v1, and breaking any of it now requires a major release.
   
   - **Every export, command, flag and config field is assigned a tier** —
@@ -126,8 +126,8 @@
   - **Cross-browser build gate in CI.** A new `pnpm check:cross-browser` builds
     every example for Chrome, Firefox, Edge and Safari and asserts each emitted
     manifest carries that browser's shape. Live-browser e2e remains Chromium-only.
-  - **New docs**: [API stability](https://extforge.arshadshah.com/reference/stability/)
-    and [Upgrading to v1](https://extforge.arshadshah.com/guides/migration-v1/).
+  - **New docs**: [API stability](https://docs.arshadshah.com/extforge/reference/stability/)
+    and [Upgrading to v1](https://docs.arshadshah.com/extforge/guides/migration-v1/).
   - **`CHANGELOG.md` no longer carries a stale `[Unreleased]` section.** Its
     contents (HMR v3, SWC + React Fast Refresh, content-script HMR scaffolding,
     centralized logging) all shipped in `0.3.0` and `0.4.0`.
@@ -156,7 +156,7 @@
   - **Scaffold fix.** `extforge init` with a non-Tailwind `css` choice no longer
     writes `@tailwind` layer directives into `src/styles/globals.css`.
   
-  Docs: new [Styling guide](https://extforge.arshadshah.com/guides/styling/) plus
+  Docs: new [Styling guide](https://docs.arshadshah.com/extforge/guides/styling/) plus
   updated configuration and plugin references.
 
 ## 0.6.0
